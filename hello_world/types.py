@@ -1,10 +1,10 @@
 from dataclasses import dataclass
+from retriever.flow import io
 
-@dataclass
+@io
 class GreeterInput:
     name: str = "World"
 
-@dataclass
+@io
 class GreeterOutput:
     greeting: str = ""
-
