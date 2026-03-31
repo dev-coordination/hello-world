@@ -1,0 +1,14 @@
+[project]
+name = "hello-world"
+version = "0.1.0"
+dependencies = []
+
+[tool.retriever.module]
+module = "hello_world"
+min_retriever_version = "0.0.0"
+
+[tool.retriever.module.exports]
+GreeterFlow = "hello_world.flow:GreeterFlow"
+GreeterInput = "hello_world.types:GreeterInput"
+GreeterOutput = "hello_world.types:GreeterOutput"
+
